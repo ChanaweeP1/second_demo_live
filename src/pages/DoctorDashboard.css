@@ -1,0 +1,48 @@
+.doctor-header {
+    --background: #FEC5E5; /* Light pink header */
+    --padding-top: 15px;
+    --padding-bottom: 15px;
+}
+
+.doctor-title {
+    font-size: 2.2rem;
+    font-weight: bold;
+    color: #000;
+}
+
+.doctor-avatar-circle {
+    border: 3px solid #ff0080; /* Bright pink border */
+    width: 45px;
+    height: 45px;
+    margin-right: 15px;
+}
+
+.doctor-bg {
+    --background: #FFDFEE;
+}
+
+.button-container-doctor {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    height: 80%; /* Centers buttons vertically */
+}
+
+.doctor-main-btn {
+    --background: #ff69b4;
+    --background-activated: #ff1493;
+    --border-radius: 40px;
+    --box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    width: 80%;
+    height: 70px;
+    font-size: 1.3rem;
+    font-weight: bold;
+}
+
+.doctor-footer {
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+}

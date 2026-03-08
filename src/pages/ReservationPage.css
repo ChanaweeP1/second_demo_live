@@ -1,0 +1,92 @@
+.Reservation-toolbar {
+     --background: #FEC5E5; /* Light pink header */
+    --padding-top: 15px;
+    --padding-bottom: 15px;
+}
+
+.Reservation-title {
+    font-size: 2.2rem;
+    font-weight: bold;
+    color: #000;
+}
+
+.Reservation-content {
+    --background: #FFDFEE;
+}
+
+.Reservation-background {
+    --background: linear-gradient(to bottom, #ffe4f0 0%, #ffffff 100%);
+}
+
+.logo-section {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px 0;
+}
+.app-logo{
+    width: 180px;
+    margin-bottom: 20px;
+}
+
+.input-box-container {
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 20px;
+    margin-top: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    font-size: 1.5rem;
+}
+
+.custom-input {
+    --background: #f9f9f9;
+    --border-radius: 12px;
+    border: 1px solid #e0e0e0;
+    margin-top: 5px;
+    font-size: 1.5rem;
+}
+
+.input-header {
+    font-weight: bold;
+    border-left: 4px solid var(--ion-color-primary);
+    padding-left: 10px;
+    margin-bottom: 15px; 
+}
+
+.confirm-btn {
+    --background: #ff69b4;
+    --background-activated: #ff1493;
+    --border-radius: 40px;
+    --box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    margin-top: 20px;
+    font-size: 1.5rem;
+    height: 55px;
+}
+
+.reservation-card {
+    background: #fff0f6;
+    border-radius: 15px;
+    padding: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    margin-top: 0px;
+     align-items: center;   /* จัดกลางแนวนอน */
+    text-align: center;    /* จัดกลางตัวหนังสือ */
+    font-size: 1.5rem;
+     font-weight: 700;
+}
+
+.custom-back-btn {
+  color: #9f0085ff; /* สีลูกศร */
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.35));
+}
+.custom-title {
+  color: #9f0085ff; /* สีข้อความ */
+  font-weight: bold;
+  font-weight: 700;
+}
+
+.summary-text {
+  font-size: 1.5rem !important;   /* ปรับขนาดตรงนี้ */
+  font-weight: 700;
+  line-height: 1.6;
+}

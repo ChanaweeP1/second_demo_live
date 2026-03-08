@@ -1,0 +1,134 @@
+.Appointment-toolbar {
+     --background: #FEC5E5; /* Light pink header */
+    --padding-top: 15px;
+    --padding-bottom: 15px;
+}
+
+.Appointment-title {
+    font-size: 2.2rem;
+    font-weight: bold;
+    color: #000;
+}
+
+/* Container to help the calendar stand out */
+.calendar-container {
+    display: flex;
+    justify-content: center;
+    padding: 20px 10px;
+    background: #FFDFEE; /* Light grey background to create contrast with the white calendar */
+    border-radius: 20px;
+    margin: 10px;
+}
+
+/* The actual Calendar Card */
+.react-calendar {
+    width: 100%;
+    max-width: 420px;
+    background-color: #ffffff !important; /* Force white background */
+    color: #222; /* Dark text for readability */
+    border: 2px solid #ff9fd0 !important; /* Visible border */
+    border-radius: 16px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15); /* Strong shadow for depth */
+    padding: 10px;
+    font-family: 'Inter', sans-serif;
+    font-size: 1.6rem;
+}
+
+.react-calendar__tile {
+  height: 80px;
+  padding: 10px 0;
+  overflow: visible !important;
+  text-overflow: unset !important;
+}
+
+/* High Contrast for Navigation (Month/Year buttons) */
+.react-calendar__navigation button {
+    color: #a0006d !important;
+    font-weight: bold;
+    font-size: 1.6rem;
+}
+
+
+/* Day Names (Mon Tue Wed) */
+.react-calendar__month-view__weekdays {
+    color: #7a0060;
+    font-weight: 600;
+    font-size: 1.4rem;
+}
+
+.react-calendar__month-view__weekdays__weekday abbr {
+  text-decoration: none;
+  border-bottom: none;
+}
+
+/* Styling the Days */
+.react-calendar__month-view__days__day {
+    color: #6a0055 !important;
+    font-weight: 500;
+    font-size: 1.4rem;
+}
+
+/* Weekend */
+.react-calendar__month-view__days__day--weekend {
+    color: #e0004d !important;
+}
+
+/* Today */
+.react-calendar__tile--now {
+    background: #ffd2ea !important;
+    color: #5a0047 !important;
+    border-radius: 12px;
+}
+
+/* Selected Day */
+.react-calendar__tile--active {
+    background: #d63384 !important;
+    color: #ffffff !important;
+    border-radius: 12px;
+    font-weight: bold;
+    box-shadow: 0 4px 10px rgba(214, 51, 132, 0.4);
+}
+
+/* Hover */
+.react-calendar__tile:enabled:hover,
+.react-calendar__tile:enabled:focus {
+    background-color: #ffe3f3;
+    border-radius: 12px;
+    color: #a0006d;
+}
+
+/* Appointment list */
+.appointment-list {
+    margin-top: 25px;
+}
+
+.appt-card {
+    --background: #ffffff;
+    margin-bottom: 12px;
+    border-radius: 15px;
+    border: 1px solid #ffb5da;
+    --padding-start: 15px;
+}
+
+/* Hint Text */
+.hint-text {
+    color: #b70089;
+    font-size: 1.5rem;
+    margin-top: 15px;
+    text-align: center;
+}
+
+/* Header button */
+.custom-back-btn {
+  color: #9f0085;
+  filter: drop-shadow(0 2px 4px rgba(0,0,0,0.35));
+}
+
+.custom-title {
+  color: #9f0085;
+  font-weight: bold;
+}
+
+.Appointment-content {
+    --background: #FFDFEE;
+}

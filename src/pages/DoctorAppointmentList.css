@@ -1,0 +1,66 @@
+.section-container{
+  margin-bottom:25px;
+}
+
+.appt-card{
+  border-radius:16px;
+  padding:14px;
+  margin-bottom:12px;
+  box-shadow:0 2px 6px rgba(0,0,0,.05);
+}
+
+.appt-card-row{
+  display:flex;
+  align-items:center;
+}
+
+.date-badge{
+  background:white;
+  border-radius:10px;
+  padding:4px 10px;
+  font-weight:600;
+  font-size:14px;
+  margin-right:12px;
+}
+
+.card-info{
+  flex:1;
+}
+
+.patient-name{
+  font-weight:600;
+  font-size:16px;
+  margin-bottom:4px;
+}
+
+.card-meta{
+  display:flex;
+  gap:16px;
+  font-size:14px;
+}
+
+.meta-item{
+  display:flex;
+  align-items:center;
+  gap:4px;
+}
+
+.card-arrow{
+  margin-left:auto;
+  font-size:20px;
+  color:#666;
+}
+
+/* status colors */
+
+.card-pending{
+  background:#f7c144;
+}
+
+.card-success{
+  background:#9ef2a5;
+}
+
+.card-danger{
+  background:#f48091;
+}
